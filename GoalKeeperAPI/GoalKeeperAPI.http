@@ -1,0 +1,6 @@
+@GoalKeeperAPI_HostAddress = http://localhost:5277
+
+GET {{GoalKeeperAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
