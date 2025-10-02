@@ -1,4 +1,4 @@
-# Project Name: Undecided (Tentatively: AI Productivity Project)
+# Project Name: GoalKeeper 
 ## Contact Info
 Caleb Packer
 
@@ -8,7 +8,6 @@ Phone: (770)733-2838
 
 ## Stakeholders
 - Brother Kumar
-- ChatGPT
 - Students and Professionals
 ## Project Purpose
 There are so many productivity apps out there right now. Most people are using multiple,
@@ -17,7 +16,7 @@ phones, some on the computer, some in browser, and as a result there is lots of 
 time and constant context switching.
 This project is designed to tackle that problem by combining everything into one desktop
 app. Users will be able to take notes, track deadlines, and create personalized AI profiles to
-help them stay organized and focused. By using the ChatGPT API, the app will offer smart,
+help them stay organized and focused. The app will offer smart,
 customizable support, with features like color-coded AI personas, goal-oriented task
 management, and device syncing.
 ## Background/Prior Knowledge
@@ -77,7 +76,9 @@ great way to push myself and learn more about what I find interesting.
 - Estimated Cost: Maximum $80-100: $20–40 for API usage during
 development/testing +~$60 for ChatGPT subscription
 ## Dependencies
-- Languages: C#
+- Language: C#
+- Framworks: .NET MAUI, ASP.NET Core Web API
+- Database: SQLite
 - IDE: VS Code
 - Platforms: Windows
 - Deployment: Local installer
