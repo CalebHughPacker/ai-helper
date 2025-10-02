@@ -1,4 +1,4 @@
-# Project Name: GoalKeeper 
+# Project Name: GoalKeeper ⚽
 ## Contact Info
 Caleb Packer
 
@@ -77,7 +77,7 @@ great way to push myself and learn more about what I find interesting.
 development/testing +~$60 for ChatGPT subscription
 ## Dependencies
 - Language: C#
-- Framworks: .NET MAUI, ASP.NET Core Web API
+- Framworks: WPF, ASP.NET Core Web API
 - Database: SQLite
 - IDE: VS Code
 - Platforms: Windows
